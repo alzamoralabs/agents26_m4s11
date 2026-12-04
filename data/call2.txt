@@ -1,0 +1,18 @@
+Agente: Buenas tardes, gracias por comunicarse con Soporte al Cliente, mi nombre es Marcos, ¿con quién tengo el gusto?
+Cliente: Hola, soy Laura Gómez. Estoy muy enojada, es la tercera vez que llamo por el mismo problema.
+Agente: Entiendo, Laura, lamento mucho que esto haya pasado varias veces. Antes de continuar, ¿me confirma su número de documento para ubicar su cuenta?
+Cliente: Sí, 34.556.789.
+Agente: Gracias. Ya veo su cuenta. Cuénteme, ¿qué fue exactamente lo que pasó?
+Cliente: Me facturaron un servicio que cancelé hace dos meses y ya llamé dos veces y nadie me soluciona nada.
+Agente: La entiendo perfectamente, es totalmente válido que esté molesta por tener que llamar varias veces por lo mismo. Voy a revisar el historial de su cuenta ahora mismo.
+Cliente: Ok.
+Agente: Veo que efectivamente el servicio fue dado de baja el 12 de mayo, pero el sistema de facturación no procesó la baja correctamente. Le pido disculpas por el inconveniente.
+Cliente: ¿Y ahora qué va a pasar? Necesito que me devuelvan la plata.
+Agente: Voy a generar un ticket de reclamo por facturación indebida y voy a solicitar el reintegro del monto cobrado de más. Esto normalmente tarda entre 5 y 7 días hábiles en reflejarse.
+Cliente: Está bien, pero ya me dijeron eso antes y nunca pasó nada.
+Agente: Comprendo su desconfianza dado lo que vivió. Le voy a dar el número de ticket para que pueda hacer seguimiento: RC-88291. Además, voy a dejar una nota en su cuenta marcando que esta es la tercera gestión sobre el mismo tema, para que quede prioridad si necesita volver a llamar.
+Cliente: Bueno, gracias.
+Agente: ¿Hay algo más en lo que la pueda ayudar?
+Cliente: No, eso era todo.
+Agente: Perfecto, Laura. Nuevamente le pido disculpas por los inconvenientes. Va a recibir un correo con el número de ticket y las novedades del reintegro. Que tenga buena tarde.
+Cliente: Gracias, igualmente.

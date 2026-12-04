@@ -1,0 +1,8 @@
+{
+  "_comentario": "Pesos relativos de cada dimensión para el puntaje global. Deben sumar 1.0. Editable por el equipo de Calidad sin tocar código.",
+  "empatia": 0.25,
+  "resolucion": 0.30,
+  "calidad_servicio": 0.20,
+  "claridad_comunicacion": 0.15,
+  "adherencia_protocolo": 0.10
+}

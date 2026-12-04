@@ -1,0 +1,34 @@
+{
+  "reporte_caso": {
+    "codigo_caso": "2025fin01",
+    "generado": "2025-10-09 02:05:00",
+    "titulo": "Reporte de Reclamo Financiero",
+    "resumen_caso": "El cliente, María Fernanda López Ramírez, ha reportado un doble cobro en su tarjeta de crédito bajo el concepto de mantenimiento bancario. El monto fue debitado dos veces en el mismo período de facturación.",
+    "datos_clave": {
+      "cliente": "María Fernanda López Ramírez",
+      "fecha_reclamo": "2025-10-09",
+      "monto_cobrado": 30,
+      "moneda": "USD",
+      "concepto": "Mantenimiento bancario",
+      "factura_numero": "TRX-458921",
+      "tarjeta": "****-****-****-7421"
+    },
+    "descripcion_caso": "El cliente detectó que en su estado de cuenta de octubre se le aplicó dos veces el cargo por mantenimiento bancario, generando un doble cobro de $30 en total. Solicita la devolución inmediata del monto cobrado en exceso.",
+    "historial_comunicacion": [
+      {
+        "fecha": "2025-10-09 00:45:12 UTC",
+        "detalle": "El cliente llamó al centro de atención reportando el doble cobro en su tarjeta de crédito."
+      },
+      {
+        "fecha": "2025-10-09 01:10:37 UTC",
+        "detalle": "El agente de soporte confirmó la existencia de dos cargos idénticos en el mismo período y abrió el caso de reclamo."
+      }
+    ],
+    "opinion_final": "Pendiente.",
+    "recomendacion": "Pendiente.",
+    "firma": {
+      "analista": "",
+      "empresa": ""
+    }
+  }
+}

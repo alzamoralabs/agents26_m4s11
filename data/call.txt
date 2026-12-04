@@ -1,0 +1,30 @@
+📞 Transcripción de llamada – Banco Continental
+🗓️ Fecha: 09 de octubre de 2025
+🕘 Hora de inicio: 10:12 a.m.
+👤 Cliente: Juan Rodríguez (DNI: 45678901)
+👩‍💼 Asesor: Carla Méndez – Área de Atención al Cliente
+
+[10:12:05] Carla Méndez:
+Buenos días, habla Carla Méndez del Banco Continental. ¿Con quién tengo el gusto?
+[10:12:10] Juan Rodríguez:
+Buenos días, soy Juan Rodríguez. Estoy llamando porque acabo de recibir una notificación de aprobación de un crédito personal que yo no he solicitado.
+[10:12:25] Carla Méndez:
+Lamento mucho escuchar eso, señor Rodríguez. Permítame verificar su información. ¿Podría confirmarme su número de DNI y la dirección registrada?
+[10:12:35] Juan Rodríguez:
+Claro, mi DNI es 45678901 y mi dirección es Av. Los Álamos 234, San Borja.
+[10:12:50] Carla Méndez:
+Gracias. Ya estoy accediendo a su perfil… Veo aquí un crédito personal aprobado ayer por S/ 15,000 con desembolso programado para mañana. ¿Está seguro de no haber iniciado este trámite por la app o en alguna agencia?
+[10:13:10] Juan Rodríguez:
+Completamente seguro. No he solicitado ningún crédito. Me preocupa que alguien haya usado mis datos.
+[10:13:25] Carla Méndez:
+Entiendo su preocupación. Vamos a proceder con el bloqueo inmediato del desembolso y registrar un reclamo por posible suplantación de identidad. ¿Desea que también bloqueemos temporalmente su acceso a la banca por internet?
+[10:13:40] Juan Rodríguez:
+Sí, por favor. Prefiero prevenir cualquier otro movimiento.
+[10:13:55] Carla Méndez:
+Perfecto. Ya está bloqueado. El número de reclamo es 20251009-CRD-8932. En un plazo máximo de 5 días hábiles recibirá una respuesta formal. Mientras tanto, le recomiendo cambiar sus contraseñas y estar atento a cualquier comunicación sospechosa.
+[10:14:20] Juan Rodríguez:
+Gracias, Carla. Aprecio mucho tu ayuda.
+[10:14:30] Carla Méndez:
+Estamos para servirle, señor Rodríguez. Que tenga un buen día y no dude en llamarnos ante cualquier novedad.
+🕘 Hora de finalización: 10:14:35 a.m.
+📌 Duración total de la llamada: 2 minutos y 30 segundo
